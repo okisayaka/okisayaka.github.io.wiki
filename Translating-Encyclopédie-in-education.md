@@ -6,7 +6,7 @@ Contents related to my seminars using Diderot & D'Alembert's _Encyclopédie_
 * 項目「教育」（Éducation/Education）
 * 項目「大学」（Université/University）
 * 項目「コレージュ」（Collège/College［abridged］）
-* 項目「ペダゴーグ」（Pédagogue）
+* [項目「ペダゴーグ」（Pédagogue）](https://github.com/okisayaka/okisayaka.github.io/wiki/Pédagoue--ペダゴーグ（教育者）)
 
 
 Under construction
