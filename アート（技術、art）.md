@@ -2,6 +2,8 @@
 ［訳者注］
 この記事においてDiderotは、Encyclopediaの、そしてart、あるいはtradeとindustryの定義において、最も重要なパートのひとつを論じている。同項目は、Encyclopediaの初版の出版以前の1751年1月に、Diderotの発展的なProspectusを批判した、Mémories de Trévouxの著者であるJesuit Father Berthierの手紙とともに分割して出版されるほど、重要であると18世紀の著者らに考えられていた。この項目において、DiderotがFrancis Baconから借用した拡張は、Disciple of English Thought (New York: Columbia University Press, 1913)のpp. 245–255として、R. Loyalty Cruによって分析された。詳しくは："The Influence of Francis Bacon on Diderot's Interprétation de la nature ," The Romanic Review , XXXIV (1943), esp. 327–330.を参照。
 
+***
+
 ［本文］
 　Art。抽象的な形而上学用語。人は、自然、機能、使用、そして存在とその表象の質についての観察を蓄積することから始めた。その後、全て同じ事物に向けられた道具や法則の仕組みを生み出すために、行った観察結果と結びついた中心点や焦点を科学やartと名付けた。例：人は言葉の使い方と機能を振り返り、それから「文法」という後を発明した。文法は特定の事物を関係づける道具と法則の仕組みの名である。；この事物は多関節音。
 Artとscienceについても同様。Abstractionの項を参照。
