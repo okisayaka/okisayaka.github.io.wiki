@@ -2,7 +2,7 @@ Contents related to my seminars using Diderot & D'Alembert's _Encyclopédie_
 
 ディドロ＆ダランベールの『百科全書』を教材した授業関連のコンテンツ
 
-* 項目[「アート（技術）」（Art/Art）]　(https://github.com/okisayaka/okisayaka.github.io/wiki/アート（技術、ART）)
+* [項目「アート（技術）」（Art/Art）](https://github.com/okisayaka/okisayaka.github.io/wiki/アート（技術、ART）)
 * 項目「教育」（Éducation/Education）
 * 項目「大学」（Université/University）
 * 項目「コレージュ」（Collège/College［abridged］）
