@@ -1,4 +1,4 @@
-ART
+ART, Vol. 1 (1751), pp. 713–717
 
 ［訳者注］
 この記事においてDiderotは、Encyclopediaの、そしてart、あるいはtradeとindustryの定義において、最も重要なパートのひとつを論じている。同項目は、Encyclopediaの初版の出版以前の1751年1月に、Diderotの発展的なProspectusを批判した、Mémories de Trévouxの著者であるJesuit Father Berthierの手紙とともに分割して出版されるほど、重要であると18世紀の著者らに考えられていた。この項目において、DiderotがFrancis Baconから借用した拡張は、Disciple of English Thought (New York: Columbia University Press, 1913)のpp. 245–255として、R. Loyalty Cruによって分析された。詳しくは："The Influence of Francis Bacon on Diderot's Interprétation de la nature ," The Romanic Review , XXXIV (1943), esp. 327–330.を参照。
