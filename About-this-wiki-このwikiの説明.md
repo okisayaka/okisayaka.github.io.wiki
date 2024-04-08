@@ -1,8 +1,8 @@
-# Table of contents 目次
-Welcome to the okisayaka.github.io wiki!
+# ディドロ、ダランベール『百科全書』（Encyclopédie）と教育
 
-* [**Education in _Encyclopédie_**](https://github.com/okisayaka/okisayaka.github.io/wiki/Education-in-Encyclopédie-『百科全書』における教育)
-* * Translation in Japanese of the articles in _Encyclopédie_
+18世紀の西洋は教育の歴史にとって重要な概念や実践が生まれた時代として知られる。また、当時のフランスでなされた世紀の大事典編纂事業であった『百科全書』は『百科全書』は周知の通り現代の大型事典やオンライン事典等のルーツともいえる代表的な書物であるが、実は教育制度も含めた当時の宗教・政治体制一般への異議申し立ての意図を含んだ闘争的な書物でもあったことで知られる。編者のディドロ、ダランベールや著者の一人であるルソーなどはその教育思想でも知られるが、そうした著名な著者以外にも、教育についての議論や、科学、文学、芸術など各分野の教育の理想と方法について語る項目が見られる。
 
-建設中
+* [**Education in Encyclopédie ディドロ、ダランベール『百科全書』（Encyclopédie）における「教育」関連項目訳**](https://github.com/okisayaka/okisayaka.github.io/wiki/Education-in-Encyclopédie-『百科全書』における教育)
+* * 『百科全書』における「教育」関連項目を翻訳しています
+
 
